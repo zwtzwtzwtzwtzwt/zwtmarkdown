@@ -1,12 +1,24 @@
 {
   "recentFiles": [
     {
-      "basename": "片假名记忆",
-      "path": "日语学习/记忆/片假名记忆.md"
+      "basename": "日语动词变形规则",
+      "path": "日语学习/日语动词变形规则.md"
+    },
+    {
+      "basename": "练习",
+      "path": "日语学习/练习.md"
+    },
+    {
+      "basename": "五十音图",
+      "path": "日语学习/五十音图/五十音图.md"
     },
     {
       "basename": "五十英图记忆",
-      "path": "日语学习/记忆/五十英图记忆.md"
+      "path": "日语学习/五十音图/五十英图记忆.md"
+    },
+    {
+      "basename": "片假名记忆",
+      "path": "日语学习/五十音图/片假名记忆.md"
     },
     {
       "basename": "人称",
@@ -23,10 +35,6 @@
     {
       "basename": "疑问词",
       "path": "日语学习/语法总结/疑问词.md"
-    },
-    {
-      "basename": "日语动词变形规则",
-      "path": "日语学习/日语动词变形规则.md"
     },
     {
       "basename": "日语动词变形后的不同形态的用法",
@@ -59,10 +67,6 @@
     {
       "basename": "README",
       "path": "README.md"
-    },
-    {
-      "basename": "练习",
-      "path": "日语学习/练习.md"
     },
     {
       "basename": "月  季节",
