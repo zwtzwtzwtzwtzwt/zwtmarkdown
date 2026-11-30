@@ -5,6 +5,10 @@
       "path": "日语学习/核心/核心.md"
     },
     {
+      "basename": "README",
+      "path": "README.md"
+    },
+    {
       "basename": "日语动词四种时态",
       "path": "日语学习/日语动词四种时态.md"
     },
@@ -79,10 +83,6 @@
     {
       "basename": "疑问词",
       "path": "日语学习/语法总结/疑问词.md"
-    },
-    {
-      "basename": "README",
-      "path": "README.md"
     },
     {
       "basename": "月  季节",
