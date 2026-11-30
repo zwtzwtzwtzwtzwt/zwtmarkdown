@@ -9,7 +9,25 @@
   "autoCreateForAttachmentFolder": false,
   "autoCreateForFiles": false,
   "enableCollapsing": false,
-  "excludeFolders": [],
+  "excludeFolders": [
+    {
+      "type": "folder",
+      "id": "60a7e808-1297-40b2-bf48-70692cc6857b",
+      "path": "日语学习/记忆",
+      "subFolders": false,
+      "disableSync": true,
+      "disableAutoCreate": true,
+      "disableFolderNote": true,
+      "enableCollapsing": false,
+      "position": 0,
+      "excludeFromFolderOverview": false,
+      "string": "",
+      "hideInSettings": true,
+      "showFolderNote": true,
+      "detached": true,
+      "detachedFilePath": "日语学习/记忆/记忆.md"
+    }
+  ],
   "whitelistFolders": [],
   "showDeleteConfirmation": true,
   "underlineFolder": true,
