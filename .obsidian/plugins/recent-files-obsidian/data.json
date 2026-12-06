@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "日语助词ha",
+      "path": "日语学习/语法总结/日语助词ha.md"
+    },
+    {
       "basename": "上课笔记",
       "path": "日语学习/上课笔记.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "java核心类库",
       "path": "9微服务作业/java核心类库.md"
-    },
-    {
-      "basename": "信号量实现互斥和同步",
-      "path": "5操作系统/同步与互斥/信号量实现互斥和同步.md"
     }
   ],
   "omittedPaths": [],
