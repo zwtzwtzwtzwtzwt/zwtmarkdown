@@ -1,8 +1,8 @@
 {
   "recentFiles": [
     {
-      "basename": "README",
-      "path": "README.md"
+      "basename": "ga和wa的区别",
+      "path": "日语学习/语法总结/ga和wa的区别.md"
     },
     {
       "basename": "日语动词变形规则",
@@ -13,20 +13,24 @@
       "path": "日语学习/核心/核心.md"
     },
     {
-      "basename": "一天的时间",
-      "path": "日语学习/时间/一天的时间.md"
-    },
-    {
-      "basename": "日语不按通用规则变形的词",
-      "path": "日语学习/日语不按通用规则变形的词.md"
+      "basename": "疑问词",
+      "path": "日语学习/语法总结/疑问词.md"
     },
     {
       "basename": "日语动词四种时态",
       "path": "日语学习/日语动词四种时态.md"
     },
     {
-      "basename": "疑问词",
-      "path": "日语学习/语法总结/疑问词.md"
+      "basename": "README",
+      "path": "README.md"
+    },
+    {
+      "basename": "一天的时间",
+      "path": "日语学习/时间/一天的时间.md"
+    },
+    {
+      "basename": "日语不按通用规则变形的词",
+      "path": "日语学习/日语不按通用规则变形的词.md"
     },
     {
       "basename": "语气词和叹词",
@@ -195,10 +199,6 @@
     {
       "basename": "Java 后端 DTO等",
       "path": "9微服务作业/Java 后端 DTO等.md"
-    },
-    {
-      "basename": "java核心类库",
-      "path": "9微服务作业/java核心类库.md"
     }
   ],
   "omittedPaths": [],
