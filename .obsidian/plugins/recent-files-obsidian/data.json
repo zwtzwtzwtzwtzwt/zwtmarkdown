@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "动词",
+      "path": "日语学习/单词/动词.md"
+    },
+    {
       "basename": "README",
       "path": "README.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "数据库",
       "path": "培训/数据库/数据库.md"
-    },
-    {
-      "basename": "compose 操作",
-      "path": "9微服务作业/compose 操作.md"
     }
   ],
   "omittedPaths": [],
