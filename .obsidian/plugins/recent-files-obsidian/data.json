@@ -1,12 +1,20 @@
 {
   "recentFiles": [
     {
-      "basename": "核心",
-      "path": "日语学习/核心/核心.md"
+      "basename": "五十音图",
+      "path": "日语学习/五十音图/五十音图.md"
     },
     {
       "basename": "README",
       "path": "README.md"
+    },
+    {
+      "basename": "2026-12-09-日语播客：餐厅场景地道日语影子跟读【上篇】（可打开中文字幕）",
+      "path": "Clippings/Bilibili/2026-12-09-日语播客：餐厅场景地道日语影子跟读【上篇】（可打开中文字幕）.md"
+    },
+    {
+      "basename": "核心",
+      "path": "日语学习/核心/核心.md"
     },
     {
       "basename": "动词",
@@ -91,10 +99,6 @@
     {
       "basename": "练习",
       "path": "日语学习/练习.md"
-    },
-    {
-      "basename": "五十音图",
-      "path": "日语学习/五十音图/五十音图.md"
     },
     {
       "basename": "日语名词形容词动词过去式用法",
@@ -195,10 +199,6 @@
     {
       "basename": "使用 RedisStream 搭建消息队列",
       "path": "简历面试/使用 RedisStream 搭建消息队列.md"
-    },
-    {
-      "basename": "数据库",
-      "path": "培训/数据库/数据库.md"
     }
   ],
   "omittedPaths": [],
