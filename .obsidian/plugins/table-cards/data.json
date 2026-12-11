@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 3,
+  "setupVersion": 1,
+  "locale": "auto",
+  "lastDeckId": null,
+  "perDeck": {},
+  "appearance": {
+    "preset": "obsidian",
+    "overlay": "auto",
+    "size": "comfort",
+    "windowBackground": "#101114",
+    "cardBackground": "#17181c",
+    "primaryText": "#f1f1f1",
+    "secondaryText": "#b5b7bd",
+    "labelText": "#898c94",
+    "accent": "#a7a9ae",
+    "borderColor": "#34363d",
+    "radius": 20,
+    "border": "thin",
+    "borderWidth": 1,
+    "padding": 22,
+    "gap": 14,
+    "wordScale": 1,
+    "cardShadow": true,
+    "twoColumn": true,
+    "twoColumnFrom": 840,
+    "maxWidth": 920
+  },
+  "decks": []
+}
