@@ -1,0 +1,11 @@
+{
+  "sizePercent": 80,
+  "visible": {
+    "image": true,
+    "svg": false,
+    "pdf": true,
+    "video": true,
+    "audio": true,
+    "table": true
+  }
+}
