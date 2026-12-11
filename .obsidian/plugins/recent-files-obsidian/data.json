@@ -1,6 +1,14 @@
 {
   "recentFiles": [
     {
+      "basename": "上课笔记",
+      "path": "日语学习/上课笔记.md"
+    },
+    {
+      "basename": "一天的时间",
+      "path": "日语学习/时间/一天的时间.md"
+    },
+    {
       "basename": "README",
       "path": "README.md"
     },
@@ -45,10 +53,6 @@
       "path": "日语学习/日语学习.md"
     },
     {
-      "basename": "上课笔记",
-      "path": "日语学习/上课笔记.md"
-    },
-    {
       "basename": "自动词和他动词",
       "path": "日语学习/语法总结/自动词和他动词.md"
     },
@@ -63,10 +67,6 @@
     {
       "basename": "日语动词四种时态",
       "path": "日语学习/日语动词四种时态.md"
-    },
-    {
-      "basename": "一天的时间",
-      "path": "日语学习/时间/一天的时间.md"
     },
     {
       "basename": "日语不按通用规则变形的词",
