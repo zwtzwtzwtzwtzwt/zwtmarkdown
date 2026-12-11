@@ -1,6 +1,18 @@
 {
   "recentFiles": [
     {
+      "basename": "日语播客：餐厅场景地道日语影子跟读【下篇】 (1)",
+      "path": "file:C:/Users/15698/Downloads/日语播客：餐厅场景地道日语影子跟读【下篇】 (1).md"
+    },
+    {
+      "basename": "核心",
+      "path": "日语学习/核心/核心.md"
+    },
+    {
+      "basename": "日语动词变形规则",
+      "path": "日语学习/日语动词变形规则.md"
+    },
+    {
       "basename": "五十音图",
       "path": "日语学习/五十音图/五十音图.md"
     },
@@ -13,16 +25,8 @@
       "path": "Clippings/Bilibili/2026-12-09-日语播客：餐厅场景地道日语影子跟读【上篇】（可打开中文字幕）.md"
     },
     {
-      "basename": "核心",
-      "path": "日语学习/核心/核心.md"
-    },
-    {
       "basename": "动词",
       "path": "日语学习/单词/动词.md"
-    },
-    {
-      "basename": "日语动词变形规则",
-      "path": "日语学习/日语动词变形规则.md"
     },
     {
       "basename": "日语学习",
@@ -195,10 +199,6 @@
     {
       "basename": "重点知识点",
       "path": "2数据结构/9查找/B树/重点知识点.md"
-    },
-    {
-      "basename": "使用 RedisStream 搭建消息队列",
-      "path": "简历面试/使用 RedisStream 搭建消息队列.md"
     }
   ],
   "omittedPaths": [],
