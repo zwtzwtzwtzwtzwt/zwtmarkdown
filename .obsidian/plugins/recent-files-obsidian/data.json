@@ -9,12 +9,16 @@
       "path": "日语学习/核心/核心.md"
     },
     {
-      "basename": "日语学习",
-      "path": "日语学习/日语学习.md"
-    },
-    {
       "basename": "README",
       "path": "README.md"
+    },
+    {
+      "basename": "1",
+      "path": "file:C:/Users/15698/Downloads/1.md"
+    },
+    {
+      "basename": "日语学习",
+      "path": "日语学习/日语学习.md"
     },
     {
       "basename": "上课笔记",
@@ -195,10 +199,6 @@
     {
       "basename": "B+树",
       "path": "2数据结构/9查找/B树/B+树.md"
-    },
-    {
-      "basename": "B树的基本概念",
-      "path": "2数据结构/9查找/B树/B树的基本概念.md"
     }
   ],
   "omittedPaths": [],
