@@ -1,6 +1,14 @@
 {
   "recentFiles": [
     {
+      "basename": "日语学习",
+      "path": "日语学习/日语学习.md"
+    },
+    {
+      "basename": "动词名词的形",
+      "path": "日语学习/动词名词的形.md"
+    },
+    {
       "basename": "日语动词变形规则",
       "path": "日语学习/日语动词变形规则.md"
     },
@@ -15,10 +23,6 @@
     {
       "basename": "1",
       "path": "file:C:/Users/15698/Downloads/1.md"
-    },
-    {
-      "basename": "日语学习",
-      "path": "日语学习/日语学习.md"
     },
     {
       "basename": "上课笔记",
@@ -195,10 +199,6 @@
     {
       "basename": "枚举类和record",
       "path": "9微服务作业/枚举类和record.md"
-    },
-    {
-      "basename": "B+树",
-      "path": "2数据结构/9查找/B树/B+树.md"
     }
   ],
   "omittedPaths": [],
