@@ -1,6 +1,14 @@
 {
   "recentFiles": [
     {
+      "basename": "测试",
+      "path": "日语播客/测试.md"
+    },
+    {
+      "basename": "#01 Real Japanese for Restaurants (Part1) - Shadowing & Role Play Practice (2)",
+      "path": "file:F:/桌面/日语学习/视频/#01 Real Japanese for Restaurants (Part1) - Shadowing & Role Play Practice (2).srt"
+    },
+    {
       "basename": "%2301 Real Japanese for Restaurants (Part1) _ Shadowing & Role Play Practice - かなまとぺ Kanamatope_360p",
       "path": "media-lib/%2301 Real Japanese for Restaurants (Part1) _ Shadowing & Role Play Practice - かなまとぺ Kanamatope_360p.md"
     },
@@ -11,10 +19,6 @@
     {
       "basename": "1",
       "path": "file:C:/Users/15698/Downloads/1.md"
-    },
-    {
-      "basename": "测试",
-      "path": "日语播客/测试.md"
     },
     {
       "basename": "日语学习",
@@ -195,10 +199,6 @@
     {
       "basename": "培训",
       "path": "培训/培训.md"
-    },
-    {
-      "basename": "不知道的",
-      "path": "培训/数据库/不知道的.md"
     }
   ],
   "omittedPaths": [],
