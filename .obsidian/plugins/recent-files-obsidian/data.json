@@ -1,6 +1,14 @@
 {
   "recentFiles": [
     {
+      "basename": "README",
+      "path": "README.md"
+    },
+    {
+      "basename": "code_artifact (10)",
+      "path": "file:C:/Users/15698/Downloads/code_artifact (10).md"
+    },
+    {
       "basename": "日语动词变形规则",
       "path": "日语学习/日语动词变形规则.md"
     },
@@ -11,10 +19,6 @@
     {
       "basename": "日语学习",
       "path": "日语学习/日语学习.md"
-    },
-    {
-      "basename": "README",
-      "path": "README.md"
     },
     {
       "basename": "动词名词的形",
@@ -195,10 +199,6 @@
     {
       "basename": "数据库查询顺序",
       "path": "培训/数据库/数据库查询顺序.md"
-    },
-    {
-      "basename": "枚举类和record",
-      "path": "9微服务作业/枚举类和record.md"
     }
   ],
   "omittedPaths": [],
