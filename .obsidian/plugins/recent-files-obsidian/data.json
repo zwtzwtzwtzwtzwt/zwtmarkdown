@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "japanese_analysis",
+      "path": "file:C:/Users/15698/Downloads/japanese_analysis.md"
+    },
+    {
       "basename": "biaori_sentence_analysis_v4",
       "path": "file:C:/Users/15698/Downloads/biaori_sentence_analysis_v4.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "片假名记忆",
       "path": "日语学习/五十音图/片假名记忆.md"
-    },
-    {
-      "basename": "日语长音",
-      "path": "日语学习/五十音图/日语长音.md"
     }
   ],
   "omittedPaths": [],
