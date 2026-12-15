@@ -9,16 +9,20 @@
       "path": "日语学习/核心/核心.md"
     },
     {
+      "basename": "README",
+      "path": "README.md"
+    },
+    {
+      "basename": "SKILL",
+      "path": "file:C:/Users/15698/.workbuddy/skills/biaori-japanese-analyzer/SKILL.md"
+    },
+    {
       "basename": "日语学习",
       "path": "日语学习/日语学习.md"
     },
     {
       "basename": "标日精读解析_この街の朝の光が窓から差し込んで",
       "path": "file:C:/Users/15698/WorkBuddy/spaces/2026_11_19_12-54-38/标日精读解析_この街の朝の光が窓から差し込んで.md"
-    },
-    {
-      "basename": "SKILL",
-      "path": "file:C:/Users/15698/.workbuddy/skills/biaori-japanese-analyzer/SKILL.md"
     },
     {
       "basename": "SKILL",
@@ -87,10 +91,6 @@
     {
       "basename": "2026-12-09-日语播客：餐厅场景地道日语影子跟读【上篇】（可打开中文字幕）",
       "path": "Clippings/Bilibili/2026-12-09-日语播客：餐厅场景地道日语影子跟读【上篇】（可打开中文字幕）.md"
-    },
-    {
-      "basename": "README",
-      "path": "README.md"
     },
     {
       "basename": "SKILL",
